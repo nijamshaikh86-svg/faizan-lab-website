@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Faizan Pathology Laboratory</title>
+
+<style>
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f4f9ff;
+}
+
+header {
+    background: #0077b6;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav {
+    background: #023e8a;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+.hero {
+    padding: 40px;
+    text-align: center;
+    background: #90e0ef;
+}
+
+.section {
+    padding: 30px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ccc;
+}
+
+input, select {
+    padding: 10px;
+    width: 90%;
+    margin: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    background: #0077b6;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    padding: 15px;
+    border-radius: 50%;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+footer {
+    background: #03045e;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Faizan Pathology Laboratory</h1>
+<p>Accurate Reports | Trusted Service</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#services">Services</a>
+<a href="#booking">Book Test</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="hero">
+<h2>Best Blood Testing Lab in Pimple Gurav</h2>
+<p>Fast, Reliable & Affordable Health Checkups</p>
+</div>
+
+<div class="section" id="services">
+<h2>Our Services</h2>
+
+<div class="card">Blood Test</div>
+<div class="card">Full Body Checkup</div>
+<div class="card">Home Sample Collection</div>
+
+</div>
+
+<!-- BOOKING FORM -->
+<div class="section" id="booking">
+<h2>Book Your Test Online</h2>
+
+<form onsubmit="sendWhatsApp(); return false;">
+<input type="text" id="name" placeholder="Your Name" required><br>
+<input type="tel" id="phone" placeholder="Phone Number" required><br>
+
+<select id="test">
+<option>Blood Test</option>
+<option>Full Body Checkup</option>
+<option>Home Collection</option>
+</select><br>
+
+<button type="submit">Book on WhatsApp</button>
+</form>
+</div>
+
+<div class="section" id="contact">
+<h2>Contact Us</h2>
+<p>📞 9021768948</p>
+<p>📍 Near Choudhary Hospital, Pimple Gurav</p>
+</div>
+
+<!-- WhatsApp Floating Button -->
+<a class="whatsapp" href="https://wa.me/919021768948" target="_blank">💬</a>
+
+<footer>
+<p>© 2026 Faizan Pathology Laboratory</p>
+</footer>
+
+<script>
+function sendWhatsApp() {
+    var name = document.getElementById("name").value;
+    var phone = document.getElementById("phone").value;
+    var test = document.getElementById("test").value;
+
+    var message = "New Booking:%0AName: " + name + "%0APhone: " + phone + "%0ATest: " + test;
+
+    var url = "https://wa.me/919021768948?text=" + message;
+
+    window.open(url, '_blank');
+}
+</script>
+
+</body>
+</html>
